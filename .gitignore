@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+
+# Allow an example environment file, if added later
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Test and coverage
+.coverage
+htmlcov/git status
